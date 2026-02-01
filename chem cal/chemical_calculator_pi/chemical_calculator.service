@@ -1,0 +1,17 @@
+[Unit]
+Description=Chemical Calculator Application
+After=graphical.target systemd-user-sessions.service
+
+[Service]
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/chemical_calculator_pi
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/pi/.Xauthority
+Environment=QT_QPA_PLATFORM=xcb
+ExecStart=/bin/bash /home/pi/chemical_calculator_pi/launch_app.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical.target

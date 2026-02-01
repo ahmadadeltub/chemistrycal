@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Chemical Calculator
+Exec=/home/pi/chemical_calculator_pi/launch_app.sh
+Terminal=false
+StartupNotify=false

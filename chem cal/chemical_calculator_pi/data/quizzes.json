@@ -1,0 +1,482 @@
+[
+    {
+        "id": 1,
+        "type": "symbol",
+        "question": "What is the symbol for Sodium?",
+        "options": [
+            "S",
+            "Na",
+            "So",
+            "Sd"
+        ],
+        "answer": "Na"
+    },
+    {
+        "id": 2,
+        "type": "symbol",
+        "question": "What is the symbol for Potassium?",
+        "options": [
+            "P",
+            "Po",
+            "K",
+            "Pt"
+        ],
+        "answer": "K"
+    },
+    {
+        "id": 3,
+        "type": "symbol",
+        "question": "What is the symbol for Iron?",
+        "options": [
+            "Ir",
+            "I",
+            "Fe",
+            "F"
+        ],
+        "answer": "Fe"
+    },
+    {
+        "id": 4,
+        "type": "symbol",
+        "question": "What is the symbol for Gold?",
+        "options": [
+            "Go",
+            "Gd",
+            "Au",
+            "Ag"
+        ],
+        "answer": "Au"
+    },
+    {
+        "id": 5,
+        "type": "symbol",
+        "question": "What is the symbol for Silver?",
+        "options": [
+            "Si",
+            "Ag",
+            "Sr",
+            "S"
+        ],
+        "answer": "Ag"
+    },
+    {
+        "id": 6,
+        "type": "symbol",
+        "question": "What is the symbol for Mercury?",
+        "options": [
+            "Me",
+            "Mc",
+            "Mr",
+            "Hg"
+        ],
+        "answer": "Hg"
+    },
+    {
+        "id": 7,
+        "type": "symbol",
+        "question": "What is the symbol for Lead?",
+        "options": [
+            "Le",
+            "Ld",
+            "Pb",
+            "L"
+        ],
+        "answer": "Pb"
+    },
+    {
+        "id": 8,
+        "type": "symbol",
+        "question": "What is the symbol for Tungsten?",
+        "options": [
+            "Tu",
+            "Tg",
+            "T",
+            "W"
+        ],
+        "answer": "W"
+    },
+    {
+        "id": 9,
+        "type": "atomic_number",
+        "question": "What is the atomic number of Oxygen?",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "answer": "8"
+    },
+    {
+        "id": 10,
+        "type": "atomic_number",
+        "question": "What is the atomic number of Carbon?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "answer": "6"
+    },
+    {
+        "id": 11,
+        "type": "atomic_number",
+        "question": "What is the atomic number of Hydrogen?",
+        "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+        ],
+        "answer": "1"
+    },
+    {
+        "id": 12,
+        "type": "atomic_number",
+        "question": "What is the atomic number of Nitrogen?",
+        "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "answer": "7"
+    },
+    {
+        "id": 13,
+        "type": "atomic_number",
+        "question": "What is the atomic number of Helium?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 14,
+        "type": "group",
+        "question": "Which group is Neon in?",
+        "options": [
+            "1",
+            "2",
+            "17",
+            "18"
+        ],
+        "answer": "18"
+    },
+    {
+        "id": 15,
+        "type": "group",
+        "question": "Which group are alkali metals in?",
+        "options": [
+            "1",
+            "2",
+            "17",
+            "18"
+        ],
+        "answer": "1"
+    },
+    {
+        "id": 16,
+        "type": "group",
+        "question": "Which group are halogens in?",
+        "options": [
+            "1",
+            "2",
+            "17",
+            "18"
+        ],
+        "answer": "17"
+    },
+    {
+        "id": 17,
+        "type": "group",
+        "question": "Which group are noble gases in?",
+        "options": [
+            "1",
+            "2",
+            "17",
+            "18"
+        ],
+        "answer": "18"
+    },
+    {
+        "id": 18,
+        "type": "category",
+        "question": "What category is Chlorine?",
+        "options": [
+            "Noble gas",
+            "Halogen",
+            "Nonmetal",
+            "Metal"
+        ],
+        "answer": "Halogen"
+    },
+    {
+        "id": 19,
+        "type": "category",
+        "question": "What category is Argon?",
+        "options": [
+            "Noble gas",
+            "Halogen",
+            "Nonmetal",
+            "Metal"
+        ],
+        "answer": "Noble gas"
+    },
+    {
+        "id": 20,
+        "type": "category",
+        "question": "What category is Silicon?",
+        "options": [
+            "Metal",
+            "Nonmetal",
+            "Metalloid",
+            "Noble gas"
+        ],
+        "answer": "Metalloid"
+    },
+    {
+        "id": 21,
+        "type": "category",
+        "question": "What category is Copper?",
+        "options": [
+            "Alkali metal",
+            "Alkaline earth",
+            "Transition metal",
+            "Post-transition"
+        ],
+        "answer": "Transition metal"
+    },
+    {
+        "id": 22,
+        "type": "element_name",
+        "question": "Which element has symbol Ca?",
+        "options": [
+            "Carbon",
+            "Calcium",
+            "Cadmium",
+            "Cesium"
+        ],
+        "answer": "Calcium"
+    },
+    {
+        "id": 23,
+        "type": "element_name",
+        "question": "Which element has symbol Mg?",
+        "options": [
+            "Manganese",
+            "Mercury",
+            "Magnesium",
+            "Molybdenum"
+        ],
+        "answer": "Magnesium"
+    },
+    {
+        "id": 24,
+        "type": "element_name",
+        "question": "Which element has symbol Cl?",
+        "options": [
+            "Calcium",
+            "Chlorine",
+            "Carbon",
+            "Copper"
+        ],
+        "answer": "Chlorine"
+    },
+    {
+        "id": 25,
+        "type": "element_name",
+        "question": "Which element has symbol Ne?",
+        "options": [
+            "Nitrogen",
+            "Neon",
+            "Nickel",
+            "Neptunium"
+        ],
+        "answer": "Neon"
+    },
+    {
+        "id": 26,
+        "type": "state",
+        "question": "What is the state of Oxygen at STP?",
+        "options": [
+            "Solid",
+            "Liquid",
+            "Gas",
+            "Plasma"
+        ],
+        "answer": "Gas"
+    },
+    {
+        "id": 27,
+        "type": "state",
+        "question": "What is the only metal liquid at room temperature?",
+        "options": [
+            "Lead",
+            "Gallium",
+            "Mercury",
+            "Sodium"
+        ],
+        "answer": "Mercury"
+    },
+    {
+        "id": 28,
+        "type": "state",
+        "question": "What is the state of Iron at STP?",
+        "options": [
+            "Solid",
+            "Liquid",
+            "Gas",
+            "Plasma"
+        ],
+        "answer": "Solid"
+    },
+    {
+        "id": 29,
+        "type": "properties",
+        "question": "Which element has the highest electronegativity?",
+        "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Chlorine",
+            "Fluorine"
+        ],
+        "answer": "Fluorine"
+    },
+    {
+        "id": 30,
+        "type": "properties",
+        "question": "Which element has the highest melting point?",
+        "options": [
+            "Iron",
+            "Tungsten",
+            "Carbon",
+            "Titanium"
+        ],
+        "answer": "Tungsten"
+    },
+    {
+        "id": 31,
+        "type": "formula",
+        "question": "What is the formula for water?",
+        "options": [
+            "HO",
+            "H2O",
+            "H2O2",
+            "OH"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "id": 32,
+        "type": "formula",
+        "question": "What is the formula for table salt?",
+        "options": [
+            "NaCl",
+            "NaCl2",
+            "Na2Cl",
+            "KCl"
+        ],
+        "answer": "NaCl"
+    },
+    {
+        "id": 33,
+        "type": "formula",
+        "question": "What is the formula for carbon dioxide?",
+        "options": [
+            "CO",
+            "C2O",
+            "CO2",
+            "CO3"
+        ],
+        "answer": "CO2"
+    },
+    {
+        "id": 34,
+        "type": "formula",
+        "question": "What is the formula for sulfuric acid?",
+        "options": [
+            "H2SO3",
+            "H2SO4",
+            "HSO4",
+            "H2S"
+        ],
+        "answer": "H2SO4"
+    },
+    {
+        "id": 35,
+        "type": "concept",
+        "question": "What is Avogadro's number approximately?",
+        "options": [
+            "6.02×10²²",
+            "6.02×10²³",
+            "6.02×10²⁴",
+            "3.14×10²³"
+        ],
+        "answer": "6.02×10²³"
+    },
+    {
+        "id": 36,
+        "type": "concept",
+        "question": "What is the pH of a neutral solution?",
+        "options": [
+            "0",
+            "1",
+            "7",
+            "14"
+        ],
+        "answer": "7"
+    },
+    {
+        "id": 37,
+        "type": "concept",
+        "question": "At 25°C, pH + pOH equals?",
+        "options": [
+            "7",
+            "10",
+            "14",
+            "21"
+        ],
+        "answer": "14"
+    },
+    {
+        "id": 38,
+        "type": "concept",
+        "question": "What units is molarity measured in?",
+        "options": [
+            "g/L",
+            "mol/L",
+            "mol/mL",
+            "g/mol"
+        ],
+        "answer": "mol/L"
+    },
+    {
+        "id": 39,
+        "type": "period",
+        "question": "In which period is Sodium?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": "3"
+    },
+    {
+        "id": 40,
+        "type": "period",
+        "question": "In which period is Potassium?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": "4"
+    }
+]

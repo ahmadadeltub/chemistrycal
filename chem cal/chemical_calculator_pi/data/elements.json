@@ -1,0 +1,2134 @@
+[
+    {
+        "atomic_number": 1,
+        "symbol": "H",
+        "name": "Hydrogen",
+        "atomic_mass": 1.008,
+        "group": 1,
+        "period": 1,
+        "category": "Nonmetal",
+        "state": "Gas",
+        "electronegativity": 2.20,
+        "electron_config": "1s¹",
+        "oxidation_states": [
+            1,
+            -1
+        ],
+        "description": "Lightest element, most abundant in universe",
+        "uses": "Fuel cells, ammonia production, hydrogenation"
+    },
+    {
+        "atomic_number": 2,
+        "symbol": "He",
+        "name": "Helium",
+        "atomic_mass": 4.0026,
+        "group": 18,
+        "period": 1,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": null,
+        "electron_config": "1s²",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Second lightest element, inert noble gas",
+        "uses": "Balloons, cryogenics, welding"
+    },
+    {
+        "atomic_number": 3,
+        "symbol": "Li",
+        "name": "Lithium",
+        "atomic_mass": 6.94,
+        "group": 1,
+        "period": 2,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.98,
+        "electron_config": "[He] 2s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Lightest metal, highly reactive",
+        "uses": "Batteries, pharmaceuticals, ceramics"
+    },
+    {
+        "atomic_number": 4,
+        "symbol": "Be",
+        "name": "Beryllium",
+        "atomic_mass": 9.0122,
+        "group": 2,
+        "period": 2,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 1.57,
+        "electron_config": "[He] 2s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Lightweight, stiff metal",
+        "uses": "Aerospace, X-ray windows, alloys"
+    },
+    {
+        "atomic_number": 5,
+        "symbol": "B",
+        "name": "Boron",
+        "atomic_mass": 10.81,
+        "group": 13,
+        "period": 2,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.04,
+        "electron_config": "[He] 2s² 2p¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Hard metalloid, forms strong covalent bonds",
+        "uses": "Glass, detergents, semiconductors"
+    },
+    {
+        "atomic_number": 6,
+        "symbol": "C",
+        "name": "Carbon",
+        "atomic_mass": 12.011,
+        "group": 14,
+        "period": 2,
+        "category": "Nonmetal",
+        "state": "Solid",
+        "electronegativity": 2.55,
+        "electron_config": "[He] 2s² 2p²",
+        "oxidation_states": [
+            4,
+            2,
+            -4
+        ],
+        "description": "Basis of organic chemistry, forms many allotropes",
+        "uses": "Fuels, plastics, steel, diamonds"
+    },
+    {
+        "atomic_number": 7,
+        "symbol": "N",
+        "name": "Nitrogen",
+        "atomic_mass": 14.007,
+        "group": 15,
+        "period": 2,
+        "category": "Nonmetal",
+        "state": "Gas",
+        "electronegativity": 3.04,
+        "electron_config": "[He] 2s² 2p³",
+        "oxidation_states": [
+            5,
+            4,
+            3,
+            2,
+            -3
+        ],
+        "description": "Makes up 78% of Earth's atmosphere",
+        "uses": "Fertilizers, explosives, cryogenics"
+    },
+    {
+        "atomic_number": 8,
+        "symbol": "O",
+        "name": "Oxygen",
+        "atomic_mass": 15.999,
+        "group": 16,
+        "period": 2,
+        "category": "Nonmetal",
+        "state": "Gas",
+        "electronegativity": 3.44,
+        "electron_config": "[He] 2s² 2p⁴",
+        "oxidation_states": [
+            -2,
+            -1
+        ],
+        "description": "Essential for respiration, highly reactive",
+        "uses": "Respiration, combustion, steelmaking"
+    },
+    {
+        "atomic_number": 9,
+        "symbol": "F",
+        "name": "Fluorine",
+        "atomic_mass": 18.998,
+        "group": 17,
+        "period": 2,
+        "category": "Halogen",
+        "state": "Gas",
+        "electronegativity": 3.98,
+        "electron_config": "[He] 2s² 2p⁵",
+        "oxidation_states": [
+            -1
+        ],
+        "description": "Most electronegative element",
+        "uses": "Toothpaste, Teflon, refrigerants"
+    },
+    {
+        "atomic_number": 10,
+        "symbol": "Ne",
+        "name": "Neon",
+        "atomic_mass": 20.180,
+        "group": 18,
+        "period": 2,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": null,
+        "electron_config": "[He] 2s² 2p⁶",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Inert gas, produces red-orange glow in discharge tubes",
+        "uses": "Neon signs, lasers, cryogenics"
+    },
+    {
+        "atomic_number": 11,
+        "symbol": "Na",
+        "name": "Sodium",
+        "atomic_mass": 22.990,
+        "group": 1,
+        "period": 3,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.93,
+        "electron_config": "[Ne] 3s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Soft, highly reactive metal",
+        "uses": "Table salt, street lamps, chemical synthesis"
+    },
+    {
+        "atomic_number": 12,
+        "symbol": "Mg",
+        "name": "Magnesium",
+        "atomic_mass": 24.305,
+        "group": 2,
+        "period": 3,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 1.31,
+        "electron_config": "[Ne] 3s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Lightweight structural metal",
+        "uses": "Alloys, fireworks, medicine"
+    },
+    {
+        "atomic_number": 13,
+        "symbol": "Al",
+        "name": "Aluminum",
+        "atomic_mass": 26.982,
+        "group": 13,
+        "period": 3,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.61,
+        "electron_config": "[Ne] 3s² 3p¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Most abundant metal in Earth's crust",
+        "uses": "Aircraft, packaging, construction"
+    },
+    {
+        "atomic_number": 14,
+        "symbol": "Si",
+        "name": "Silicon",
+        "atomic_mass": 28.085,
+        "group": 14,
+        "period": 3,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 1.90,
+        "electron_config": "[Ne] 3s² 3p²",
+        "oxidation_states": [
+            4,
+            -4
+        ],
+        "description": "Second most abundant element in Earth's crust",
+        "uses": "Electronics, glass, solar cells"
+    },
+    {
+        "atomic_number": 15,
+        "symbol": "P",
+        "name": "Phosphorus",
+        "atomic_mass": 30.974,
+        "group": 15,
+        "period": 3,
+        "category": "Nonmetal",
+        "state": "Solid",
+        "electronegativity": 2.19,
+        "electron_config": "[Ne] 3s² 3p³",
+        "oxidation_states": [
+            5,
+            3,
+            -3
+        ],
+        "description": "Essential for life, exists in several allotropes",
+        "uses": "Fertilizers, matches, detergents"
+    },
+    {
+        "atomic_number": 16,
+        "symbol": "S",
+        "name": "Sulfur",
+        "atomic_mass": 32.06,
+        "group": 16,
+        "period": 3,
+        "category": "Nonmetal",
+        "state": "Solid",
+        "electronegativity": 2.58,
+        "electron_config": "[Ne] 3s² 3p⁴",
+        "oxidation_states": [
+            6,
+            4,
+            -2
+        ],
+        "description": "Yellow nonmetal, essential for life",
+        "uses": "Sulfuric acid, rubber, fungicides"
+    },
+    {
+        "atomic_number": 17,
+        "symbol": "Cl",
+        "name": "Chlorine",
+        "atomic_mass": 35.45,
+        "group": 17,
+        "period": 3,
+        "category": "Halogen",
+        "state": "Gas",
+        "electronegativity": 3.16,
+        "electron_config": "[Ne] 3s² 3p⁵",
+        "oxidation_states": [
+            7,
+            5,
+            3,
+            1,
+            -1
+        ],
+        "description": "Toxic yellow-green gas, strong oxidizer",
+        "uses": "Water treatment, PVC, bleach"
+    },
+    {
+        "atomic_number": 18,
+        "symbol": "Ar",
+        "name": "Argon",
+        "atomic_mass": 39.948,
+        "group": 18,
+        "period": 3,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": null,
+        "electron_config": "[Ne] 3s² 3p⁶",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Third most abundant gas in atmosphere",
+        "uses": "Welding, light bulbs, preserving wine"
+    },
+    {
+        "atomic_number": 19,
+        "symbol": "K",
+        "name": "Potassium",
+        "atomic_mass": 39.098,
+        "group": 1,
+        "period": 4,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.82,
+        "electron_config": "[Ar] 4s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Highly reactive silvery metal",
+        "uses": "Fertilizers, soap, gunpowder"
+    },
+    {
+        "atomic_number": 20,
+        "symbol": "Ca",
+        "name": "Calcium",
+        "atomic_mass": 40.078,
+        "group": 2,
+        "period": 4,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 1.00,
+        "electron_config": "[Ar] 4s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Essential for bones and teeth",
+        "uses": "Cement, steel, supplements"
+    },
+    {
+        "atomic_number": 21,
+        "symbol": "Sc",
+        "name": "Scandium",
+        "atomic_mass": 44.956,
+        "group": 3,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.36,
+        "electron_config": "[Ar] 3d¹ 4s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Light transition metal",
+        "uses": "Aerospace alloys, sports equipment"
+    },
+    {
+        "atomic_number": 22,
+        "symbol": "Ti",
+        "name": "Titanium",
+        "atomic_mass": 47.867,
+        "group": 4,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.54,
+        "electron_config": "[Ar] 3d² 4s²",
+        "oxidation_states": [
+            4,
+            3,
+            2
+        ],
+        "description": "Strong, lightweight, corrosion-resistant",
+        "uses": "Aircraft, implants, pigments"
+    },
+    {
+        "atomic_number": 23,
+        "symbol": "V",
+        "name": "Vanadium",
+        "atomic_mass": 50.942,
+        "group": 5,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.63,
+        "electron_config": "[Ar] 3d³ 4s²",
+        "oxidation_states": [
+            5,
+            4,
+            3,
+            2
+        ],
+        "description": "Hard, silvery-gray metal",
+        "uses": "Steel alloys, catalysts"
+    },
+    {
+        "atomic_number": 24,
+        "symbol": "Cr",
+        "name": "Chromium",
+        "atomic_mass": 51.996,
+        "group": 6,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.66,
+        "electron_config": "[Ar] 3d⁵ 4s¹",
+        "oxidation_states": [
+            6,
+            3,
+            2
+        ],
+        "description": "Hard, lustrous metal",
+        "uses": "Chrome plating, stainless steel"
+    },
+    {
+        "atomic_number": 25,
+        "symbol": "Mn",
+        "name": "Manganese",
+        "atomic_mass": 54.938,
+        "group": 7,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.55,
+        "electron_config": "[Ar] 3d⁵ 4s²",
+        "oxidation_states": [
+            7,
+            4,
+            3,
+            2
+        ],
+        "description": "Essential trace element, hard metal",
+        "uses": "Steel production, batteries"
+    },
+    {
+        "atomic_number": 26,
+        "symbol": "Fe",
+        "name": "Iron",
+        "atomic_mass": 55.845,
+        "group": 8,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.83,
+        "electron_config": "[Ar] 3d⁶ 4s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Most common element on Earth by mass",
+        "uses": "Steel, construction, magnets"
+    },
+    {
+        "atomic_number": 27,
+        "symbol": "Co",
+        "name": "Cobalt",
+        "atomic_mass": 58.933,
+        "group": 9,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.88,
+        "electron_config": "[Ar] 3d⁷ 4s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Hard, lustrous, silver-gray metal",
+        "uses": "Batteries, magnets, blue pigments"
+    },
+    {
+        "atomic_number": 28,
+        "symbol": "Ni",
+        "name": "Nickel",
+        "atomic_mass": 58.693,
+        "group": 10,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.91,
+        "electron_config": "[Ar] 3d⁸ 4s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Hard, ductile, silvery-white metal",
+        "uses": "Stainless steel, coins, batteries"
+    },
+    {
+        "atomic_number": 29,
+        "symbol": "Cu",
+        "name": "Copper",
+        "atomic_mass": 63.546,
+        "group": 11,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.90,
+        "electron_config": "[Ar] 3d¹⁰ 4s¹",
+        "oxidation_states": [
+            2,
+            1
+        ],
+        "description": "Excellent conductor of heat and electricity",
+        "uses": "Wiring, plumbing, coins"
+    },
+    {
+        "atomic_number": 30,
+        "symbol": "Zn",
+        "name": "Zinc",
+        "atomic_mass": 65.38,
+        "group": 12,
+        "period": 4,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.65,
+        "electron_config": "[Ar] 3d¹⁰ 4s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Bluish-white metal, essential nutrient",
+        "uses": "Galvanizing, alloys, batteries"
+    },
+    {
+        "atomic_number": 31,
+        "symbol": "Ga",
+        "name": "Gallium",
+        "atomic_mass": 69.723,
+        "group": 13,
+        "period": 4,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.81,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Low melting point metal",
+        "uses": "Semiconductors, LEDs, thermometers"
+    },
+    {
+        "atomic_number": 32,
+        "symbol": "Ge",
+        "name": "Germanium",
+        "atomic_mass": 72.630,
+        "group": 14,
+        "period": 4,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.01,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p²",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Lustrous, hard metalloid",
+        "uses": "Semiconductors, fiber optics, infrared optics"
+    },
+    {
+        "atomic_number": 33,
+        "symbol": "As",
+        "name": "Arsenic",
+        "atomic_mass": 74.922,
+        "group": 15,
+        "period": 4,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.18,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p³",
+        "oxidation_states": [
+            5,
+            3,
+            -3
+        ],
+        "description": "Toxic metalloid",
+        "uses": "Semiconductors, wood preservatives, pesticides"
+    },
+    {
+        "atomic_number": 34,
+        "symbol": "Se",
+        "name": "Selenium",
+        "atomic_mass": 78.971,
+        "group": 16,
+        "period": 4,
+        "category": "Nonmetal",
+        "state": "Solid",
+        "electronegativity": 2.55,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p⁴",
+        "oxidation_states": [
+            6,
+            4,
+            -2
+        ],
+        "description": "Essential trace element",
+        "uses": "Electronics, glass, supplements"
+    },
+    {
+        "atomic_number": 35,
+        "symbol": "Br",
+        "name": "Bromine",
+        "atomic_mass": 79.904,
+        "group": 17,
+        "period": 4,
+        "category": "Halogen",
+        "state": "Liquid",
+        "electronegativity": 2.96,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p⁵",
+        "oxidation_states": [
+            5,
+            3,
+            1,
+            -1
+        ],
+        "description": "Red-brown liquid at room temperature",
+        "uses": "Flame retardants, water treatment"
+    },
+    {
+        "atomic_number": 36,
+        "symbol": "Kr",
+        "name": "Krypton",
+        "atomic_mass": 83.798,
+        "group": 18,
+        "period": 4,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": 3.00,
+        "electron_config": "[Ar] 3d¹⁰ 4s² 4p⁶",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Colorless, odorless noble gas",
+        "uses": "Lighting, lasers, insulation"
+    },
+    {
+        "atomic_number": 37,
+        "symbol": "Rb",
+        "name": "Rubidium",
+        "atomic_mass": 85.468,
+        "group": 1,
+        "period": 5,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.82,
+        "electron_config": "[Kr] 5s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Soft, silvery-white metal",
+        "uses": "Research, atomic clocks, electronics"
+    },
+    {
+        "atomic_number": 38,
+        "symbol": "Sr",
+        "name": "Strontium",
+        "atomic_mass": 87.62,
+        "group": 2,
+        "period": 5,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 0.95,
+        "electron_config": "[Kr] 5s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Silvery metal, reacts with water",
+        "uses": "Fireworks, magnets, toothpaste"
+    },
+    {
+        "atomic_number": 39,
+        "symbol": "Y",
+        "name": "Yttrium",
+        "atomic_mass": 88.906,
+        "group": 3,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.22,
+        "electron_config": "[Kr] 4d¹ 5s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Silvery-metallic transition metal",
+        "uses": "LEDs, superconductors, lasers"
+    },
+    {
+        "atomic_number": 40,
+        "symbol": "Zr",
+        "name": "Zirconium",
+        "atomic_mass": 91.224,
+        "group": 4,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.33,
+        "electron_config": "[Kr] 4d² 5s²",
+        "oxidation_states": [
+            4
+        ],
+        "description": "Lustrous, corrosion-resistant metal",
+        "uses": "Nuclear reactors, ceramics, alloys"
+    },
+    {
+        "atomic_number": 41,
+        "symbol": "Nb",
+        "name": "Niobium",
+        "atomic_mass": 92.906,
+        "group": 5,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.60,
+        "electron_config": "[Kr] 4d⁴ 5s¹",
+        "oxidation_states": [
+            5,
+            3
+        ],
+        "description": "Gray, crystalline metal",
+        "uses": "Steel alloys, superconductors, jewelry"
+    },
+    {
+        "atomic_number": 42,
+        "symbol": "Mo",
+        "name": "Molybdenum",
+        "atomic_mass": 95.95,
+        "group": 6,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.16,
+        "electron_config": "[Kr] 4d⁵ 5s¹",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3,
+            2
+        ],
+        "description": "Silvery metal, high melting point",
+        "uses": "Steel alloys, catalysts, lubricants"
+    },
+    {
+        "atomic_number": 43,
+        "symbol": "Tc",
+        "name": "Technetium",
+        "atomic_mass": 98,
+        "group": 7,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.90,
+        "electron_config": "[Kr] 4d⁵ 5s²",
+        "oxidation_states": [
+            7,
+            6,
+            4
+        ],
+        "description": "First artificially produced element",
+        "uses": "Medical imaging, nuclear medicine"
+    },
+    {
+        "atomic_number": 44,
+        "symbol": "Ru",
+        "name": "Ruthenium",
+        "atomic_mass": 101.07,
+        "group": 8,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.20,
+        "electron_config": "[Kr] 4d⁷ 5s¹",
+        "oxidation_states": [
+            8,
+            6,
+            4,
+            3,
+            2
+        ],
+        "description": "Rare transition metal",
+        "uses": "Electronics, catalysts, jewelry"
+    },
+    {
+        "atomic_number": 45,
+        "symbol": "Rh",
+        "name": "Rhodium",
+        "atomic_mass": 102.91,
+        "group": 9,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.28,
+        "electron_config": "[Kr] 4d⁸ 5s¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Rare, silvery-white metal",
+        "uses": "Catalytic converters, jewelry, mirrors"
+    },
+    {
+        "atomic_number": 46,
+        "symbol": "Pd",
+        "name": "Palladium",
+        "atomic_mass": 106.42,
+        "group": 10,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.20,
+        "electron_config": "[Kr] 4d¹⁰",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Rare silvery-white metal",
+        "uses": "Catalytic converters, electronics, jewelry"
+    },
+    {
+        "atomic_number": 47,
+        "symbol": "Ag",
+        "name": "Silver",
+        "atomic_mass": 107.87,
+        "group": 11,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.93,
+        "electron_config": "[Kr] 4d¹⁰ 5s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Best conductor of electricity",
+        "uses": "Jewelry, electronics, photography"
+    },
+    {
+        "atomic_number": 48,
+        "symbol": "Cd",
+        "name": "Cadmium",
+        "atomic_mass": 112.41,
+        "group": 12,
+        "period": 5,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.69,
+        "electron_config": "[Kr] 4d¹⁰ 5s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Soft, bluish-white metal, toxic",
+        "uses": "Batteries, pigments, coatings"
+    },
+    {
+        "atomic_number": 49,
+        "symbol": "In",
+        "name": "Indium",
+        "atomic_mass": 114.82,
+        "group": 13,
+        "period": 5,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.78,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Soft, malleable metal",
+        "uses": "LCD screens, solders, semiconductors"
+    },
+    {
+        "atomic_number": 50,
+        "symbol": "Sn",
+        "name": "Tin",
+        "atomic_mass": 118.71,
+        "group": 14,
+        "period": 5,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.96,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p²",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Malleable, silvery metal",
+        "uses": "Cans, solder, bronze"
+    },
+    {
+        "atomic_number": 51,
+        "symbol": "Sb",
+        "name": "Antimony",
+        "atomic_mass": 121.76,
+        "group": 15,
+        "period": 5,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.05,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p³",
+        "oxidation_states": [
+            5,
+            3,
+            -3
+        ],
+        "description": "Lustrous gray metalloid",
+        "uses": "Flame retardants, batteries, alloys"
+    },
+    {
+        "atomic_number": 52,
+        "symbol": "Te",
+        "name": "Tellurium",
+        "atomic_mass": 127.60,
+        "group": 16,
+        "period": 5,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.10,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p⁴",
+        "oxidation_states": [
+            6,
+            4,
+            -2
+        ],
+        "description": "Brittle, mildly toxic metalloid",
+        "uses": "Solar cells, thermoelectrics, alloys"
+    },
+    {
+        "atomic_number": 53,
+        "symbol": "I",
+        "name": "Iodine",
+        "atomic_mass": 126.90,
+        "group": 17,
+        "period": 5,
+        "category": "Halogen",
+        "state": "Solid",
+        "electronegativity": 2.66,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p⁵",
+        "oxidation_states": [
+            7,
+            5,
+            1,
+            -1
+        ],
+        "description": "Purple-black solid, essential nutrient",
+        "uses": "Disinfectants, medicine, photography"
+    },
+    {
+        "atomic_number": 54,
+        "symbol": "Xe",
+        "name": "Xenon",
+        "atomic_mass": 131.29,
+        "group": 18,
+        "period": 5,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": 2.60,
+        "electron_config": "[Kr] 4d¹⁰ 5s² 5p⁶",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Heavy noble gas, forms compounds",
+        "uses": "Lighting, anesthesia, ion propulsion"
+    },
+    {
+        "atomic_number": 55,
+        "symbol": "Cs",
+        "name": "Cesium",
+        "atomic_mass": 132.91,
+        "group": 1,
+        "period": 6,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.79,
+        "electron_config": "[Xe] 6s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Soft, gold-colored metal",
+        "uses": "Atomic clocks, drilling fluids"
+    },
+    {
+        "atomic_number": 56,
+        "symbol": "Ba",
+        "name": "Barium",
+        "atomic_mass": 137.33,
+        "group": 2,
+        "period": 6,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 0.89,
+        "electron_config": "[Xe] 6s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Soft, silvery alkaline earth metal",
+        "uses": "Fireworks, X-ray imaging, drilling"
+    },
+    {
+        "atomic_number": 57,
+        "symbol": "La",
+        "name": "Lanthanum",
+        "atomic_mass": 138.91,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.10,
+        "electron_config": "[Xe] 5d¹ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Soft, silvery-white metal",
+        "uses": "Catalysts, batteries, optics"
+    },
+    {
+        "atomic_number": 58,
+        "symbol": "Ce",
+        "name": "Cerium",
+        "atomic_mass": 140.12,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.12,
+        "electron_config": "[Xe] 4f¹ 5d¹ 6s²",
+        "oxidation_states": [
+            4,
+            3
+        ],
+        "description": "Most abundant rare earth element",
+        "uses": "Catalytic converters, glass polishing"
+    },
+    {
+        "atomic_number": 59,
+        "symbol": "Pr",
+        "name": "Praseodymium",
+        "atomic_mass": 140.91,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.13,
+        "electron_config": "[Xe] 4f³ 6s²",
+        "oxidation_states": [
+            4,
+            3
+        ],
+        "description": "Soft, silvery metal",
+        "uses": "Magnets, lasers, glass coloring"
+    },
+    {
+        "atomic_number": 60,
+        "symbol": "Nd",
+        "name": "Neodymium",
+        "atomic_mass": 144.24,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.14,
+        "electron_config": "[Xe] 4f⁴ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Silvery-white rare earth metal",
+        "uses": "Strong magnets, lasers, glass"
+    },
+    {
+        "atomic_number": 61,
+        "symbol": "Pm",
+        "name": "Promethium",
+        "atomic_mass": 145,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.13,
+        "electron_config": "[Xe] 4f⁵ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Radioactive, no stable isotopes",
+        "uses": "Nuclear batteries, luminous paint"
+    },
+    {
+        "atomic_number": 62,
+        "symbol": "Sm",
+        "name": "Samarium",
+        "atomic_mass": 150.36,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.17,
+        "electron_config": "[Xe] 4f⁶ 6s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Moderately hard silvery metal",
+        "uses": "Magnets, cancer treatment, catalysts"
+    },
+    {
+        "atomic_number": 63,
+        "symbol": "Eu",
+        "name": "Europium",
+        "atomic_mass": 151.96,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.20,
+        "electron_config": "[Xe] 4f⁷ 6s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Most reactive rare earth metal",
+        "uses": "Phosphors, lasers, euro banknotes"
+    },
+    {
+        "atomic_number": 64,
+        "symbol": "Gd",
+        "name": "Gadolinium",
+        "atomic_mass": 157.25,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.20,
+        "electron_config": "[Xe] 4f⁷ 5d¹ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Silvery-white, malleable metal",
+        "uses": "MRI contrast, nuclear reactors"
+    },
+    {
+        "atomic_number": 65,
+        "symbol": "Tb",
+        "name": "Terbium",
+        "atomic_mass": 158.93,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.10,
+        "electron_config": "[Xe] 4f⁹ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Soft, silvery-white rare earth",
+        "uses": "Phosphors, magnets, sonar"
+    },
+    {
+        "atomic_number": 66,
+        "symbol": "Dy",
+        "name": "Dysprosium",
+        "atomic_mass": 162.50,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.22,
+        "electron_config": "[Xe] 4f¹⁰ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Soft, silvery metal",
+        "uses": "Magnets, lasers, nuclear reactors"
+    },
+    {
+        "atomic_number": 67,
+        "symbol": "Ho",
+        "name": "Holmium",
+        "atomic_mass": 164.93,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.23,
+        "electron_config": "[Xe] 4f¹¹ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Silvery-white, soft metal",
+        "uses": "Lasers, magnets, nuclear control rods"
+    },
+    {
+        "atomic_number": 68,
+        "symbol": "Er",
+        "name": "Erbium",
+        "atomic_mass": 167.26,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.24,
+        "electron_config": "[Xe] 4f¹² 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Soft, silvery, malleable metal",
+        "uses": "Fiber optics, lasers, metallurgy"
+    },
+    {
+        "atomic_number": 69,
+        "symbol": "Tm",
+        "name": "Thulium",
+        "atomic_mass": 168.93,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.25,
+        "electron_config": "[Xe] 4f¹³ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Least abundant lanthanide",
+        "uses": "Portable X-ray machines, lasers"
+    },
+    {
+        "atomic_number": 70,
+        "symbol": "Yb",
+        "name": "Ytterbium",
+        "atomic_mass": 173.05,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.10,
+        "electron_config": "[Xe] 4f¹⁴ 6s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Soft, silvery metal",
+        "uses": "Metallurgy, lasers, atomic clocks"
+    },
+    {
+        "atomic_number": 71,
+        "symbol": "Lu",
+        "name": "Lutetium",
+        "atomic_mass": 174.97,
+        "group": 3,
+        "period": 6,
+        "category": "Lanthanide",
+        "state": "Solid",
+        "electronegativity": 1.27,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹ 6s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Hardest and densest lanthanide",
+        "uses": "PET scans, catalysts, dating"
+    },
+    {
+        "atomic_number": 72,
+        "symbol": "Hf",
+        "name": "Hafnium",
+        "atomic_mass": 178.49,
+        "group": 4,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Xe] 4f¹⁴ 5d² 6s²",
+        "oxidation_states": [
+            4
+        ],
+        "description": "Lustrous, silvery metal",
+        "uses": "Nuclear reactors, alloys, electronics"
+    },
+    {
+        "atomic_number": 73,
+        "symbol": "Ta",
+        "name": "Tantalum",
+        "atomic_mass": 180.95,
+        "group": 5,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.50,
+        "electron_config": "[Xe] 4f¹⁴ 5d³ 6s²",
+        "oxidation_states": [
+            5
+        ],
+        "description": "Hard, blue-gray metal",
+        "uses": "Capacitors, medical implants, alloys"
+    },
+    {
+        "atomic_number": 74,
+        "symbol": "W",
+        "name": "Tungsten",
+        "atomic_mass": 183.84,
+        "group": 6,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.36,
+        "electron_config": "[Xe] 4f¹⁴ 5d⁴ 6s²",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3,
+            2
+        ],
+        "description": "Highest melting point of all elements",
+        "uses": "Light bulbs, cutting tools, alloys"
+    },
+    {
+        "atomic_number": 75,
+        "symbol": "Re",
+        "name": "Rhenium",
+        "atomic_mass": 186.21,
+        "group": 7,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 1.90,
+        "electron_config": "[Xe] 4f¹⁴ 5d⁵ 6s²",
+        "oxidation_states": [
+            7,
+            6,
+            4
+        ],
+        "description": "Dense, silvery-gray metal",
+        "uses": "Jet engines, catalysts, thermocouples"
+    },
+    {
+        "atomic_number": 76,
+        "symbol": "Os",
+        "name": "Osmium",
+        "atomic_mass": 190.23,
+        "group": 8,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.20,
+        "electron_config": "[Xe] 4f¹⁴ 5d⁶ 6s²",
+        "oxidation_states": [
+            8,
+            6,
+            4
+        ],
+        "description": "Densest naturally occurring element",
+        "uses": "Pen tips, electrical contacts, fingerprinting"
+    },
+    {
+        "atomic_number": 77,
+        "symbol": "Ir",
+        "name": "Iridium",
+        "atomic_mass": 192.22,
+        "group": 9,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.20,
+        "electron_config": "[Xe] 4f¹⁴ 5d⁷ 6s²",
+        "oxidation_states": [
+            6,
+            4,
+            3
+        ],
+        "description": "Most corrosion-resistant metal",
+        "uses": "Spark plugs, crucibles, electronics"
+    },
+    {
+        "atomic_number": 78,
+        "symbol": "Pt",
+        "name": "Platinum",
+        "atomic_mass": 195.08,
+        "group": 10,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.28,
+        "electron_config": "[Xe] 4f¹⁴ 5d⁹ 6s¹",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Dense, malleable precious metal",
+        "uses": "Catalysts, jewelry, electronics"
+    },
+    {
+        "atomic_number": 79,
+        "symbol": "Au",
+        "name": "Gold",
+        "atomic_mass": 196.97,
+        "group": 11,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": 2.54,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s¹",
+        "oxidation_states": [
+            3,
+            1
+        ],
+        "description": "Highly valued precious metal, excellent conductor",
+        "uses": "Jewelry, electronics, dentistry"
+    },
+    {
+        "atomic_number": 80,
+        "symbol": "Hg",
+        "name": "Mercury",
+        "atomic_mass": 200.59,
+        "group": 12,
+        "period": 6,
+        "category": "Transition metal",
+        "state": "Liquid",
+        "electronegativity": 2.00,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s²",
+        "oxidation_states": [
+            2,
+            1
+        ],
+        "description": "Only metal liquid at room temperature",
+        "uses": "Thermometers, barometers, dental fillings"
+    },
+    {
+        "atomic_number": 81,
+        "symbol": "Tl",
+        "name": "Thallium",
+        "atomic_mass": 204.38,
+        "group": 13,
+        "period": 6,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.62,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹",
+        "oxidation_states": [
+            3,
+            1
+        ],
+        "description": "Soft, gray metal, highly toxic",
+        "uses": "Electronics, medical imaging, glass"
+    },
+    {
+        "atomic_number": 82,
+        "symbol": "Pb",
+        "name": "Lead",
+        "atomic_mass": 207.2,
+        "group": 14,
+        "period": 6,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 1.87,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p²",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Dense, soft, malleable metal",
+        "uses": "Batteries, radiation shielding, weights"
+    },
+    {
+        "atomic_number": 83,
+        "symbol": "Bi",
+        "name": "Bismuth",
+        "atomic_mass": 208.98,
+        "group": 15,
+        "period": 6,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": 2.02,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p³",
+        "oxidation_states": [
+            5,
+            3
+        ],
+        "description": "Brittle metal with pink tinge",
+        "uses": "Pharmaceuticals, cosmetics, alloys"
+    },
+    {
+        "atomic_number": 84,
+        "symbol": "Po",
+        "name": "Polonium",
+        "atomic_mass": 209,
+        "group": 16,
+        "period": 6,
+        "category": "Metalloid",
+        "state": "Solid",
+        "electronegativity": 2.00,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴",
+        "oxidation_states": [
+            4,
+            2
+        ],
+        "description": "Rare, highly radioactive metalloid",
+        "uses": "Antistatic devices, heat sources"
+    },
+    {
+        "atomic_number": 85,
+        "symbol": "At",
+        "name": "Astatine",
+        "atomic_mass": 210,
+        "group": 17,
+        "period": 6,
+        "category": "Halogen",
+        "state": "Solid",
+        "electronegativity": 2.20,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵",
+        "oxidation_states": [
+            7,
+            5,
+            3,
+            1,
+            -1
+        ],
+        "description": "Rarest naturally occurring element",
+        "uses": "Targeted cancer treatment research"
+    },
+    {
+        "atomic_number": 86,
+        "symbol": "Rn",
+        "name": "Radon",
+        "atomic_mass": 222,
+        "group": 18,
+        "period": 6,
+        "category": "Noble gas",
+        "state": "Gas",
+        "electronegativity": null,
+        "electron_config": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶",
+        "oxidation_states": [
+            0
+        ],
+        "description": "Radioactive, colorless noble gas",
+        "uses": "Radiotherapy, geological research"
+    },
+    {
+        "atomic_number": 87,
+        "symbol": "Fr",
+        "name": "Francium",
+        "atomic_mass": 223,
+        "group": 1,
+        "period": 7,
+        "category": "Alkali metal",
+        "state": "Solid",
+        "electronegativity": 0.70,
+        "electron_config": "[Rn] 7s¹",
+        "oxidation_states": [
+            1
+        ],
+        "description": "Most unstable natural element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 88,
+        "symbol": "Ra",
+        "name": "Radium",
+        "atomic_mass": 226,
+        "group": 2,
+        "period": 7,
+        "category": "Alkaline earth metal",
+        "state": "Solid",
+        "electronegativity": 0.90,
+        "electron_config": "[Rn] 7s²",
+        "oxidation_states": [
+            2
+        ],
+        "description": "Radioactive, luminescent metal",
+        "uses": "Cancer treatment, luminous paints"
+    },
+    {
+        "atomic_number": 89,
+        "symbol": "Ac",
+        "name": "Actinium",
+        "atomic_mass": 227,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.10,
+        "electron_config": "[Rn] 6d¹ 7s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "First actinide, highly radioactive",
+        "uses": "Neutron sources, research"
+    },
+    {
+        "atomic_number": 90,
+        "symbol": "Th",
+        "name": "Thorium",
+        "atomic_mass": 232.04,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 6d² 7s²",
+        "oxidation_states": [
+            4
+        ],
+        "description": "Weakly radioactive actinide",
+        "uses": "Nuclear fuel, gas mantles, alloys"
+    },
+    {
+        "atomic_number": 91,
+        "symbol": "Pa",
+        "name": "Protactinium",
+        "atomic_mass": 231.04,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.50,
+        "electron_config": "[Rn] 5f² 6d¹ 7s²",
+        "oxidation_states": [
+            5,
+            4
+        ],
+        "description": "Rare, toxic, radioactive metal",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 92,
+        "symbol": "U",
+        "name": "Uranium",
+        "atomic_mass": 238.03,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.38,
+        "electron_config": "[Rn] 5f³ 6d¹ 7s²",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3
+        ],
+        "description": "Weakly radioactive, dense metal",
+        "uses": "Nuclear power, weapons, counterweights"
+    },
+    {
+        "atomic_number": 93,
+        "symbol": "Np",
+        "name": "Neptunium",
+        "atomic_mass": 237,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.36,
+        "electron_config": "[Rn] 5f⁴ 6d¹ 7s²",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3
+        ],
+        "description": "First transuranic element",
+        "uses": "Neutron detection, research"
+    },
+    {
+        "atomic_number": 94,
+        "symbol": "Pu",
+        "name": "Plutonium",
+        "atomic_mass": 244,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.28,
+        "electron_config": "[Rn] 5f⁶ 7s²",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3
+        ],
+        "description": "Radioactive, fissile actinide",
+        "uses": "Nuclear weapons, reactors, RTGs"
+    },
+    {
+        "atomic_number": 95,
+        "symbol": "Am",
+        "name": "Americium",
+        "atomic_mass": 243,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f⁷ 7s²",
+        "oxidation_states": [
+            6,
+            5,
+            4,
+            3
+        ],
+        "description": "Synthetic radioactive metal",
+        "uses": "Smoke detectors, research"
+    },
+    {
+        "atomic_number": 96,
+        "symbol": "Cm",
+        "name": "Curium",
+        "atomic_mass": 247,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f⁷ 6d¹ 7s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Hard, dense radioactive metal",
+        "uses": "Space exploration power, research"
+    },
+    {
+        "atomic_number": 97,
+        "symbol": "Bk",
+        "name": "Berkelium",
+        "atomic_mass": 247,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f⁹ 7s²",
+        "oxidation_states": [
+            4,
+            3
+        ],
+        "description": "Synthetic radioactive metal",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 98,
+        "symbol": "Cf",
+        "name": "Californium",
+        "atomic_mass": 251,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹⁰ 7s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Strong neutron emitter",
+        "uses": "Neutron sources, oil well analysis"
+    },
+    {
+        "atomic_number": 99,
+        "symbol": "Es",
+        "name": "Einsteinium",
+        "atomic_mass": 252,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹¹ 7s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Synthetic, highly radioactive",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 100,
+        "symbol": "Fm",
+        "name": "Fermium",
+        "atomic_mass": 257,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹² 7s²",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Synthetic element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 101,
+        "symbol": "Md",
+        "name": "Mendelevium",
+        "atomic_mass": 258,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹³ 7s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Synthetic radioactive element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 102,
+        "symbol": "No",
+        "name": "Nobelium",
+        "atomic_mass": 259,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹⁴ 7s²",
+        "oxidation_states": [
+            3,
+            2
+        ],
+        "description": "Synthetic radioactive element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 103,
+        "symbol": "Lr",
+        "name": "Lawrencium",
+        "atomic_mass": 266,
+        "group": 3,
+        "period": 7,
+        "category": "Actinide",
+        "state": "Solid",
+        "electronegativity": 1.30,
+        "electron_config": "[Rn] 5f¹⁴ 7s² 7p¹",
+        "oxidation_states": [
+            3
+        ],
+        "description": "Last actinide, synthetic",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 104,
+        "symbol": "Rf",
+        "name": "Rutherfordium",
+        "atomic_mass": 267,
+        "group": 4,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d² 7s²",
+        "oxidation_states": [
+            4
+        ],
+        "description": "Synthetic transactinide element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 105,
+        "symbol": "Db",
+        "name": "Dubnium",
+        "atomic_mass": 268,
+        "group": 5,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d³ 7s²",
+        "oxidation_states": [
+            5
+        ],
+        "description": "Synthetic transactinide element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 106,
+        "symbol": "Sg",
+        "name": "Seaborgium",
+        "atomic_mass": 269,
+        "group": 6,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁴ 7s²",
+        "oxidation_states": [
+            6
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 107,
+        "symbol": "Bh",
+        "name": "Bohrium",
+        "atomic_mass": 270,
+        "group": 7,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁵ 7s²",
+        "oxidation_states": [
+            7
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 108,
+        "symbol": "Hs",
+        "name": "Hassium",
+        "atomic_mass": 277,
+        "group": 8,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁶ 7s²",
+        "oxidation_states": [
+            8
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 109,
+        "symbol": "Mt",
+        "name": "Meitnerium",
+        "atomic_mass": 278,
+        "group": 9,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁷ 7s²",
+        "oxidation_states": [
+            9,
+            6,
+            4,
+            3,
+            1
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 110,
+        "symbol": "Ds",
+        "name": "Darmstadtium",
+        "atomic_mass": 281,
+        "group": 10,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁸ 7s²",
+        "oxidation_states": [
+            8,
+            6,
+            4,
+            2
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 111,
+        "symbol": "Rg",
+        "name": "Roentgenium",
+        "atomic_mass": 282,
+        "group": 11,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d⁹ 7s²",
+        "oxidation_states": [
+            5,
+            3,
+            1,
+            -1
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 112,
+        "symbol": "Cn",
+        "name": "Copernicium",
+        "atomic_mass": 285,
+        "group": 12,
+        "period": 7,
+        "category": "Transition metal",
+        "state": "Liquid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s²",
+        "oxidation_states": [
+            2,
+            1,
+            0
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 113,
+        "symbol": "Nh",
+        "name": "Nihonium",
+        "atomic_mass": 286,
+        "group": 13,
+        "period": 7,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹",
+        "oxidation_states": [
+            3,
+            1
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 114,
+        "symbol": "Fl",
+        "name": "Flerovium",
+        "atomic_mass": 289,
+        "group": 14,
+        "period": 7,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p²",
+        "oxidation_states": [
+            6,
+            4,
+            2
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 115,
+        "symbol": "Mc",
+        "name": "Moscovium",
+        "atomic_mass": 290,
+        "group": 15,
+        "period": 7,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p³",
+        "oxidation_states": [
+            3,
+            1
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 116,
+        "symbol": "Lv",
+        "name": "Livermorium",
+        "atomic_mass": 293,
+        "group": 16,
+        "period": 7,
+        "category": "Post-transition metal",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴",
+        "oxidation_states": [
+            4,
+            2,
+            -2
+        ],
+        "description": "Synthetic superheavy element",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 117,
+        "symbol": "Ts",
+        "name": "Tennessine",
+        "atomic_mass": 294,
+        "group": 17,
+        "period": 7,
+        "category": "Halogen",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵",
+        "oxidation_states": [
+            5,
+            3,
+            1,
+            -1
+        ],
+        "description": "Synthetic superheavy halogen",
+        "uses": "Research only"
+    },
+    {
+        "atomic_number": 118,
+        "symbol": "Og",
+        "name": "Oganesson",
+        "atomic_mass": 294,
+        "group": 18,
+        "period": 7,
+        "category": "Noble gas",
+        "state": "Solid",
+        "electronegativity": null,
+        "electron_config": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶",
+        "oxidation_states": [
+            6,
+            4,
+            2,
+            1,
+            0,
+            -1
+        ],
+        "description": "Heaviest known element",
+        "uses": "Research only"
+    }
+]
